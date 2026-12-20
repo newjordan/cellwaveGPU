@@ -4,7 +4,7 @@
   "type": "module",
   "version": "0.1.0",
   "description": "Standalone playground for the CellWave fluid background — GPU velocity-field sim with live controls.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

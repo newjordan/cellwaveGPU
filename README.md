@@ -85,4 +85,4 @@ At default settings (gridSize 90, 4 forcing layers, no extra forces): ~0.17 ms o
 
 ## License
 
-MIT — see [`LICENSE`](./LICENSE). The CellWave algorithm is the author's original work, also MIT-licensed.
+MITNC-1.0 (MIT + NO CLAUDE) — see [`LICENSE`](./LICENSE). The CellWave algorithm is the author's original work, also licensed under MITNC-1.0.
